@@ -1,0 +1,12 @@
+_BASE_: "DeT-R50.yaml"
+DET:
+  BENCHMARK: "shift"
+  BURN_IN: 20000
+MODEL:
+  ROI_HEADS:
+    NUM_CLASSES: 6
+SOLVER:
+  IMS_PER_BATCH: 9
+  BASE_LR: 0.04
+  MAX_ITER: 60000
+OUTPUT_DIR: "output/shift"
